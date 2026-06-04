@@ -12,7 +12,7 @@ app.use(express.json());
 app.get("/", (_req, res) => {
   res.send("Backend running");
 });
-
+const a = 2;
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
